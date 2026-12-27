@@ -39,8 +39,7 @@ import {
 
 import { motion } from "framer-motion";
 import "./App.css";
-
-const API = "http://localhost:5000";
+const API = import.meta.env.VITE_API_URL || "http://localhost:5000";
 
 function App() {
   const [users, setUsers] = useState(100);
