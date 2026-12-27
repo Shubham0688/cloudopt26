@@ -1,0 +1,76 @@
+[
+  {
+    "id": "1798308429097",
+    "name": "My second Cloud Project.",
+    "input": {
+      "users": 100,
+      "requests": 40,
+      "storage": 20,
+      "transfer": 100
+    },
+    "results": {
+      "compute": {
+        "monthlyCost": 3420,
+        "instances": 1
+      },
+      "paas": {
+        "monthlyCost": 4860
+      },
+      "saas": {
+        "monthlyCost": 15000
+      },
+      "onPremise": {
+        "monthlyCost": 10206.666666666668
+      },
+      "currency": "INR",
+      "recommendation": {
+        "recommendedModel": "IaaS",
+        "estimatedMonthlyCost": 3420,
+        "currency": "INR",
+        "reason": "Best for users who need control over virtual machines and infrastructure.",
+        "alternatives": [
+          {
+            "name": "PaaS",
+            "cost": 4860
+          },
+          {
+            "name": "On-Premise",
+            "cost": 10206.666666666668
+          },
+          {
+            "name": "SaaS",
+            "cost": 15000
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-12-26T18:07:09.097Z"
+  },
+  {
+    "id": "1798306119870",
+    "name": "My First Cloud Project.",
+    "input": {
+      "users": 100,
+      "requests": 50,
+      "storage": 10,
+      "transfer": 10
+    },
+    "results": {
+      "compute": {
+        "monthlyCost": 2950,
+        "instances": 1
+      },
+      "paas": {
+        "monthlyCost": 4390
+      },
+      "saas": {
+        "monthlyCost": 15000
+      },
+      "onPremise": {
+        "monthlyCost": 9736.666666666668
+      },
+      "currency": "INR"
+    },
+    "createdAt": "2026-12-26T17:28:39.870Z"
+  }
+]
